@@ -29,8 +29,8 @@ Java Backend Developer (Java 17/21, Spring Boot, PostgreSQL/MySQL, Docker) — f
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/JosephHieu/QuanLyQuanCaPhe">
-    <img width="49%" src="https://github-readme-stats-wine-psi-63.vercel.app/api/pin/?username=JosephHieu&repo=QuanLyQuanCaPhe&theme=gruvbox" alt="QuanLyQuanCaPhe" />
+  <a href="https://github.com/JosephHieu/VaccineManagementSystem">
+    <img width="49%" src="https://github-readme-stats-wine-psi-63.vercel.app/api/pin/?username=JosephHieu&repo=VaccineManagementSystem&theme=gruvbox" alt="VaccineManagementSystem" />
   </a>
   <a href="https://github.com/JosephHieu/auth-user-microservices">
     <img width="49%" src="https://github-readme-stats-wine-psi-63.vercel.app/api/pin/?username=JosephHieu&repo=auth-user-microservices&theme=dark" alt="auth-user-microservices" />
